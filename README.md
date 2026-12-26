@@ -33,7 +33,7 @@ If something here looks interesting, say hi through the links below.
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Raghavendra--1729--cell-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Raghavendra-1729-cell)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Dummy__acc__1-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Dummy_acc_1)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Dummy__acc__1-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Raghav1729420)
 [![CodeChef](https://img.shields.io/badge/CodeChef-raghav1729420-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/raghav1729420)
 [![AtCoder](https://img.shields.io/badge/AtCoder-Raghav1729-111827?style=flat-square)](https://atcoder.jp/users/Raghav1729)
 
